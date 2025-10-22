@@ -1,0 +1,51 @@
+{
+  "RuleReplacerDetector": {
+    "status": "success",
+    "execution_time": 0.0002753734588623047,
+    "has_issues": true,
+    "issue_count": 2,
+    "modified_content_available": true
+  },
+  "TimeDetector": {
+    "status": "success",
+    "execution_time": 8.52492904663086,
+    "has_issues": true,
+    "issue_count": 2,
+    "modified_content_available": false
+  },
+  "DigitDetector": {
+    "status": "success",
+    "execution_time": 0.0006072521209716797,
+    "has_issues": true,
+    "issue_count": 2,
+    "modified_content_available": true
+  },
+  "DataVerifier": {
+    "status": "success",
+    "execution_time": 7.1644580364227295,
+    "has_issues": false,
+    "issue_count": 0,
+    "modified_content_available": true
+  },
+  "VariableDetector": {
+    "status": "success",
+    "execution_time": 13.073709487915039,
+    "has_issues": true,
+    "issue_count": 2,
+    "modified_content_available": true
+  },
+  "SpellChecker": {
+    "status": "success",
+    "execution_time": 16.825641632080078,
+    "has_issues": true,
+    "issue_count": 1,
+    "modified_content_available": true
+  },
+  "ConditionDetector": {
+    "status": "success",
+    "execution_time": 0.0006480216979980469,
+    "has_issues": true,
+    "issue_count": 2,
+    "modified_content_available": false
+  }
+}

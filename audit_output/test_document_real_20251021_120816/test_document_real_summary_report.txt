@@ -1,0 +1,17 @@
+稽核流程汇总报告
+==================================================
+生成时间: 2025-10-21 12:09:02
+输出目录: audit_output/test_document_real_20251021_120816
+检测器数量: 7
+
+各检测器执行结果:
+------------------------------
+✓ RuleReplacerDetector: 成功 (0.00s)
+✓ TimeDetector: 成功 (8.52s)
+✓ DigitDetector: 成功 (0.00s)
+✓ DataVerifier: 成功 (7.16s)
+✓ VariableDetector: 成功 (13.07s)
+✓ SpellChecker: 成功 (16.83s)
+✓ ConditionDetector: 成功 (0.00s)
+
+成功率: 7/7 (100.0%)

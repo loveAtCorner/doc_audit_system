@@ -1,0 +1,18 @@
+siliconflow:
+  Authorization: "sk-***"
+  api_url: "https://api.siliconflow.cn/v1/chat/completions"
+  model: "deepseek-ai/DeepSeek-V3.2-Exp"
+  timeout: 600
+  max_input_length: 80000
+  max_output_length: 16384
+
+audit:
+  output_directory: "audit_output"
+  enable_detectors:
+    - "rule_replacer"
+    - "time_detector"
+    - "digit_detector"
+    - "data_verifier"
+    - "variable_detector"
+    - "spell_checker"
+    - "condition_detector"

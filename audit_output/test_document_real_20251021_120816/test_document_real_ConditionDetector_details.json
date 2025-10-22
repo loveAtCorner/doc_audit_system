@@ -1,0 +1,50 @@
+{
+  "errors": [
+    {
+      "rule_name": "合同相关检测",
+      "error_type": "缺失必要关键词",
+      "position": [
+        171,
+        173
+      ],
+      "keyword_a": "合同",
+      "keyword_b": [
+        "签字",
+        "签署",
+        "签订"
+      ],
+      "keyword_b_display": "签字、签署、签订",
+      "expected_range": 30,
+      "message": "在'合同'前后30字符范围内未找到任何关键词: 签字、签署、签订",
+      "sentence": "- 合同编号为ABC123",
+      "sentence_position": [
+        169,
+        183
+      ],
+      "keyword_in_sentence_offset": 2
+    },
+    {
+      "rule_name": "付款相关检测",
+      "error_type": "缺失必要关键词",
+      "position": [
+        158,
+        160
+      ],
+      "keyword_a": "付款",
+      "keyword_b": [
+        "发票",
+        "收据",
+        "凭证"
+      ],
+      "keyword_b_display": "发票、收据、凭证",
+      "expected_range": 25,
+      "message": "在'付款'前后25字符范围内未找到任何关键词: 发票、收据、凭证",
+      "sentence": "- 付款金额为1000元",
+      "sentence_position": [
+        156,
+        169
+      ],
+      "keyword_in_sentence_offset": 2
+    }
+  ]
+}
